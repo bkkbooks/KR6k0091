@@ -1,0 +1,74 @@
+canonical_identifier: bkk:krp/KR6k0091/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0091/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梵網經菩薩戒本述記
+  identifiers:
+    krp: KR6k0091
+    cbeta: X38n0686
+    cbeta_old_id: X38n0686
+    authorityid: CA0000981
+    json_key: X0686
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X38/X38n0686.xml
+    old_id: X38n0686
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0091_000-X.yaml, hash: 'sha256:58bc59e6bda20842de8f255732085fdb212ae472b28432cf9f8a7dbc944907b4'}
+  - {seq: 2, filename: KR6k0091_002-X.yaml, hash: 'sha256:2463edfd63bbca50fa5e86cfe694e6b34195d9b56bf5c091e7683888bc91e85d'}
+  - {seq: 3, filename: KR6k0091_003-X.yaml, hash: 'sha256:2b4da384d0ad59d58697b87d460671df5259e0ef5c13b0a3accf4b7e270ffa82'}
+  - {seq: 4, filename: KR6k0091_004-X.yaml, hash: 'sha256:f5df702b0f30b483530827b7dc3602e5ff0f98391a7ad37ff2ddfcd842e56493'}
+  - {seq: 5, filename: KR6k0091_005-X.yaml, hash: 'sha256:1e5b820077dffa97e824794c0e58a9e87251e1a2c2c7d633c3ddec3ffb8128cc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0091_000-X.markers.yaml, hash: 'sha256:74bf62abb0864f8ed0eab950c7e0e39c13a6b6a3817a24d8bfe8ca4e2564c962'}
+  - {seq: 2, role: markers, filename: assets/KR6k0091_002-X.markers.yaml, hash: 'sha256:3340a4f99909879ecf2f42d33fa6aa6127f6003dbd9f3eda91cb58836b48ff28'}
+  - {seq: 3, role: markers, filename: assets/KR6k0091_003-X.markers.yaml, hash: 'sha256:d2cc23bb18e09337b8120ac82fcd722a231c2a076a9c3208d132cbe14f2e805f'}
+  - {seq: 4, role: markers, filename: assets/KR6k0091_004-X.markers.yaml, hash: 'sha256:aff59d6db57ed30943af2c3bf07a412b16e25a50d5e66e98f4039f43afdd117a'}
+  - {seq: 5, role: markers, filename: assets/KR6k0091_005-X.markers.yaml, hash: 'sha256:cae6e24646ab65a254c24ce0592768ab253b31196898e5c3d812dc4f58af09d0'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6k0091_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 17798
+  label: 梵網經述記上卷
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0091_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 12769
+  label: 梵網經述記上末
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0091_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 13480
+  label: 梵網經述記卷下本
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0091_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 17016
+  label: 梵網經述記卷下末
+  type: juan
+  level: 1
+hash: sha256:401b6c4e2ca981e1a5a89ea033db16a906032817502eff072cbf8b830215705d

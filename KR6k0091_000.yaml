@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0091/x/v1/juan/0
+seq: 0
+front:
+  text: 梵網經盧舍那佛說菩薩心地法門品第十後秦三藏法師鳩摩羅什譯
+  hash: sha256:cff6759c8893eac2581d4c836d200cd52a7e10bac48c1ccd6e56165ba3aa452a
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梵網經菩薩戒本述記
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X38/X38n0686.xml
+    old_id: X38n0686
+hash: sha256:58bc59e6bda20842de8f255732085fdb212ae472b28432cf9f8a7dbc944907b4
