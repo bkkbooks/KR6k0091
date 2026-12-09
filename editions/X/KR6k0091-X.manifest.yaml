@@ -25,50 +25,26 @@ assets:
   - {seq: 4, filename: KR6k0091_004-X.yaml, hash: 'sha256:f5df702b0f30b483530827b7dc3602e5ff0f98391a7ad37ff2ddfcd842e56493'}
   - {seq: 5, filename: KR6k0091_005-X.yaml, hash: 'sha256:1e5b820077dffa97e824794c0e58a9e87251e1a2c2c7d633c3ddec3ffb8128cc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0091_000-X.markers.yaml, hash: 'sha256:74bf62abb0864f8ed0eab950c7e0e39c13a6b6a3817a24d8bfe8ca4e2564c962'}
-  - {seq: 2, role: markers, filename: assets/KR6k0091_002-X.markers.yaml, hash: 'sha256:3340a4f99909879ecf2f42d33fa6aa6127f6003dbd9f3eda91cb58836b48ff28'}
-  - {seq: 3, role: markers, filename: assets/KR6k0091_003-X.markers.yaml, hash: 'sha256:d2cc23bb18e09337b8120ac82fcd722a231c2a076a9c3208d132cbe14f2e805f'}
-  - {seq: 4, role: markers, filename: assets/KR6k0091_004-X.markers.yaml, hash: 'sha256:aff59d6db57ed30943af2c3bf07a412b16e25a50d5e66e98f4039f43afdd117a'}
-  - {seq: 5, role: markers, filename: assets/KR6k0091_005-X.markers.yaml, hash: 'sha256:cae6e24646ab65a254c24ce0592768ab253b31196898e5c3d812dc4f58af09d0'}
+  - {seq: 0, role: markers, filename: assets/KR6k0091_000-X.markers.yaml, hash: 'sha256:134bef595975f11921b61abc66095c66e4c03f5d6ae4f6de0056a5d75396c4a7'}
+  - {seq: 2, role: markers, filename: assets/KR6k0091_002-X.markers.yaml, hash: 'sha256:4e5971cc01e19dbbed6f4b2879aee6efecf081aca6fcff1cc4c8f5b8e1cd485b'}
+  - {seq: 3, role: markers, filename: assets/KR6k0091_003-X.markers.yaml, hash: 'sha256:7e37a22dd820660007c3e514e402c4ba67ab14586c273b294711d1b6848c01d5'}
+  - {seq: 4, role: markers, filename: assets/KR6k0091_004-X.markers.yaml, hash: 'sha256:f25a12e75459c931c1a078182d70c94ed36f066d479b8afca8adb00a53e7bc51'}
+  - {seq: 5, role: markers, filename: assets/KR6k0091_005-X.markers.yaml, hash: 'sha256:04741da1ebcde7ee55c94e1cbd43bcad1bcd577c42f29299931b12b1a519be72'}
 table_of_contents:
-- ref:
-    seq: 2
-    marker_id: KR6k0091_X_1a-juan-start
-    span:
-    - body
-    - 0
-    - 17798
+- ref: {seq: 2, marker_id: KR6k0091_X_1a-juan-start, span: [body, 0, 17798]}
   label: 梵網經述記上卷
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6k0091_X_1b-juan-start
-    span:
-    - body
-    - 0
-    - 12769
+- ref: {seq: 3, marker_id: KR6k0091_X_1b-juan-start, span: [body, 0, 12769]}
   label: 梵網經述記上末
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6k0091_X_2a-juan-start
-    span:
-    - body
-    - 0
-    - 13480
+- ref: {seq: 4, marker_id: KR6k0091_X_2a-juan-start, span: [body, 0, 13480]}
   label: 梵網經述記卷下本
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6k0091_X_2b-juan-start
-    span:
-    - body
-    - 0
-    - 17016
+- ref: {seq: 5, marker_id: KR6k0091_X_2b-juan-start, span: [body, 0, 17016]}
   label: 梵網經述記卷下末
   type: juan
   level: 1
-hash: sha256:401b6c4e2ca981e1a5a89ea033db16a906032817502eff072cbf8b830215705d
+hash: sha256:9f338b7d9bed37ac9be206b9d1cf3567a58533b4315c25b65660377da4c273cc
